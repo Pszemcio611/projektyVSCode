@@ -1,0 +1,43 @@
+/* ===== TABLET I MNIEJSZE ===== */
+@media (max-width: 900px) {
+
+  .container {
+    flex-direction: column;   
+  }
+
+  header.top {
+    padding: 15px;
+  }
+
+  .box {
+    margin-bottom: 10px;
+  }
+}
+
+/* ===== TELEFONY ===== */
+@media (max-width: 600px) {
+
+  body {
+    font-size: 14px;
+  }
+
+  header.top h1 {
+    font-size: 22px;
+  }
+
+  .top .topics {
+    font-size: 12px;
+  }
+
+  .container {
+    padding: 10px;
+  }
+
+  .tech {
+    margin: 10px;
+  }
+
+  footer.footer {
+    font-size: 12px;
+  }
+}
